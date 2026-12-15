@@ -1,6 +1,6 @@
 # Kshana Privacy Policy
 
-_Last updated: 16 December 2026_
+_Last updated: 16 December 2026 (version 1.0.1)_
 
 Kshana is a browser extension that replaces your new tab page with a wellness dashboard. This policy explains what data Kshana handles and where it goes.
 
@@ -43,11 +43,12 @@ If you use the coach with Chrome's built-in AI model instead, it runs on-device 
 
 ## Website access
 
-Kshana asks for access to all websites so it can:
+Kshana installs with **no access to websites**. It asks for access only when you turn on a feature that needs it, and you can remove it at any time in `chrome://extensions`:
 
-- show reminder cards (eye breaks, posture, water) on the page you're reading, inside an isolated frame that doesn't read or change the page;
-- block the sites you list during a focus session;
-- count time per domain for screen-time insights.
+- **All sites**, if you choose reminders "in page" or turn on mindful pauses or doomscroll check-ins. This lets Kshana show reminder cards on the page you're reading, inside an isolated frame that doesn't read or change the page.
+- **Your calendar's domain**, if you add a calendar link, so Kshana can download that feed.
+
+Blocking sites during focus and counting time per domain use the `declarativeNetRequest` and `tabs` permissions and work without website access.
 
 Kshana does not read, collect or send the content of web pages, form inputs, cookies or browsing history.
 

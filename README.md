@@ -91,8 +91,15 @@ Full policy: [PRIVACY.md](PRIVACY.md).
 | `offscreen` | Plays soundscapes and takes posture snapshots without a visible tab |
 | `sidePanel` | The companion side panel |
 | `declarativeNetRequest` | Blocks the sites you choose during focus sessions |
+| `scripting` | Adds the reminder-card layer to web pages, only after you allow site access |
 | `favicon` | Shows site icons in quick links and screen time |
-| Access to all sites | Shows gentle in-page reminder cards on the page you're reading |
+
+Kshana asks for **no website access when you install it**. Two features ask when you turn them on:
+
+| Optional access | Asked when | Why |
+| --- | --- | --- |
+| All sites | You choose "In page" reminders, or turn on mindful pauses or doomscroll check-ins | Draws gentle cards on the page you're reading. Without it, reminders arrive as system notifications. |
+| Your calendar's domain | You save a calendar link | Downloads your calendar feed for the agenda and meeting-aware breaks |
 
 ## Credits
 
