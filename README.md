@@ -16,6 +16,14 @@ Kshana replaces Chrome's new tab page with a calm dashboard that changes with th
 
 Your data stays on your device. There is no account, server or analytics.
 
+<p align="center">
+  <img src="assets/1-dashboard-day.png" alt="Kshana dashboard in the morning" width="49%" />
+  <img src="assets/5-dashboard-night.png" alt="Kshana dashboard at night" width="49%" />
+  <img src="assets/2-focus.png" alt="Focus session and widgets" width="49%" />
+  <img src="assets/4-insights.png" alt="Weekly insights" width="49%" />
+  <img src="assets/3-stretch.png" alt="Stretch routine with animated demo" width="49%" />
+</p>
+
 ## Features
 
 **Focus**
