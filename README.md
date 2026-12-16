@@ -59,6 +59,7 @@ Your data stays on your device. There is no account, server or analytics.
 
 - Calendar agenda from any ICS or webcal link. Reminders pause during meetings.
 - Quiet hours, reduced motion and light/dark themes that follow the sky.
+- **Backups:** a daily restore point on your device, an optional daily copy in your own Google Drive, and an optional weekly file in Downloads.
 
 ## Install
 
@@ -75,7 +76,8 @@ Your data stays on your device. There is no account, server or analytics.
 
 - All data stays in `chrome.storage` on your device. Settings sync through your Chrome account if Chrome sync is on.
 - Camera frames are processed in memory and never stored or sent anywhere. Only a posture score is kept.
-- Kshana connects to the network only to download the posture model once, fetch a calendar link you add, and call the Claude API if you add your own key.
+- Kshana connects to the network only to download the posture model once, fetch a calendar link you add, call the Claude API if you add your own key, and back up to your own Google Drive if you connect it.
+- Backups never include your Claude API key or calendar link.
 
 Full policy: [PRIVACY.md](PRIVACY.md).
 
@@ -93,6 +95,7 @@ Full policy: [PRIVACY.md](PRIVACY.md).
 | `declarativeNetRequest` | Blocks the sites you choose during focus sessions |
 | `scripting` | Adds the reminder-card layer to web pages, only after you allow site access |
 | `favicon` | Shows site icons in quick links and screen time |
+| `identity` | Signs in to Google for Drive backup, only in builds with a Google client ID |
 
 Kshana asks for **no website access when you install it**. Two features ask when you turn them on:
 
@@ -100,6 +103,7 @@ Kshana asks for **no website access when you install it**. Two features ask when
 | --- | --- | --- |
 | All sites | You choose "In page" reminders, or turn on mindful pauses or doomscroll check-ins | Draws gentle cards on the page you're reading. Without it, reminders arrive as system notifications. |
 | Your calendar's domain | You save a calendar link | Downloads your calendar feed for the agenda and meeting-aware breaks |
+| Downloads | You turn on weekly backup files | Saves a backup to Downloads › Kshana backups once a week |
 
 ## Credits
 
